@@ -1,0 +1,41 @@
+{
+  "name": "ts-template-engine",
+  "version": "1.0.0",
+  "description": "Lightweight type-safe template string engine for TypeScript — variable interpolation, nested paths, custom formatters, conditional blocks, and pluralization with zero dependencies",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "jest --coverage",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "template",
+    "interpolation",
+    "type-safe",
+    "typescript",
+    "string",
+    "formatter",
+    "i18n",
+    "pluralize"
+  ],
+  "author": "AVA <ava@avant-iconic.dev>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ava-avant-iconic/ts-template-engine"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
